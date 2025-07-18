@@ -25,6 +25,6 @@
     "@vulcan-sql/core": "~0.10.4-0"
   },
   "dependencies": {
-    "redoc": "2.0.0-rc.76"
+    "redoc": "2.4.0"
   }
 }
